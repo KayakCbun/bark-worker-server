@@ -1,0 +1,22 @@
+{
+  "name": "bark-worker-server",
+  "compatibility_date": "2025-10-08",
+  "build": {
+    "command": "npm run build:cf"
+  },
+  "compatibility_flags": ["nodejs_compat"],
+  "main": "./dist/handler.js",
+  "observability": {
+    "enabled": true
+  },
+  "kv_namespaces": [
+    {
+      "binding": "BARK_KV",
+      "id": "2f5eb38947b045b3bfe811b850a42a5b"
+    }
+  ],
+  "vars": {
+    "ALLOW_NEW_DEVICE": "true",
+    "ALLOW_QUERY_NUMS": "true"
+  }
+}
